@@ -1,0 +1,31 @@
+
+body {
+    background-color: #eeeeee;
+}
+
+.content {
+    height: 300px;
+    width: 120px;
+    background-color: #222;
+    border-radius: 30px;
+    padding: 15px;
+}
+
+.red, .yellow, .green {
+    height: 85px;
+    width: 85px;
+    border-radius: 50%;
+    margin: 10px auto;
+}
+
+.red {
+    background-color: red;
+}
+
+.yellow {
+    background-color: #ffdc25;
+}
+
+.green {
+    background-color: #10b83b;
+}

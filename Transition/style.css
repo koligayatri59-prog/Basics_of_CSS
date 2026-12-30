@@ -1,0 +1,51 @@
+#box1{
+    height: 300px;
+    width: 300px;
+    display: inline-block;
+    transition-property: 2px;
+    transition-duration: 2s;
+    transition-timing-function:ease-in;
+    transition-delay: 0.25;
+    background-color: red;
+    color: aliceblue;
+    
+}
+ #box1:hover{
+    background-color: green;
+    color: beige;
+    font-size: 100px;
+    transform: rotate(90deg);
+    transform: scale(100px);
+    transform: translate(100px,100px);
+
+ }
+ #box2:active{
+    background-color: cornflowerblue;
+ }
+
+ #box2{
+     height: 300px;
+    width: 300px;
+    display: inline-block;
+    transition-property: 2px;
+    transition-duration: 2s;
+    transition-timing-function:ease-out;
+    transition-delay: 0.25;
+    background-color: rgb(255, 0, 208);
+    color: aliceblue;
+    transform: rotate(60deg);
+    transform: scale(200px);
+    transform: translate(100px,100px);
+
+}
+  #box2:hover{
+    background-color: rgb(77, 0, 128);
+    color: beige;
+    font-size: 100px;
+
+ }
+  #box2:active{
+    background-color: rgb(237, 146, 100);
+ }
+
+ 

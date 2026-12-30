@@ -1,0 +1,56 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+/* Navigation bar */
+#navbar {
+    height: 60px;
+    background-color: #0f1111;
+
+
+}
+
+/* Search button */
+button {
+    background-color: #f08804;
+}
+
+/* Amazon logo */
+#logo {
+    color: #f08804;
+    font-size: 25px;
+}
+
+/* Navigation links */
+a {
+    margin-right: 200px;
+    text-decoration: none;
+}
+
+/* Content area */
+#content {
+    height: 700px;
+    background-color: white;
+
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+/* Three colored boxes */
+.box {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 2px;
+    color: #0f1111;
+}
+/* Footer */
+footer {
+    background-color: #0f1111;
+    color: white;
+    text-align: center;
+}
